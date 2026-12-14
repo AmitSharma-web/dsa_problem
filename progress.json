@@ -1,14 +1,14 @@
 {
   "repository_name": "dsa_problem",
   "total_target": 112,
-  "total_solved": 1,
-  "completion_percentage": 0.9,
+  "total_solved": 2,
+  "completion_percentage": 1.8,
   "is_completed": false,
   "current_pointer": {
     "day": 1,
-    "level": 1,
-    "question": 2,
-    "folder_path": "day-01/level-01/question-02/"
+    "level": 2,
+    "question": 1,
+    "folder_path": "day-01/level-02/question-01/"
   },
   "solved_solutions": [
     {
@@ -19,8 +19,18 @@
       "title": "Linear Search: First Occurrence of Target",
       "difficulty": "Easy",
       "topic": "Arrays & Hashing",
+      "commit_sha": "0e24b6b2c561a24238087bd8a9663f30d97185ea"
+    },
+    {
+      "day": 1,
+      "level": 1,
+      "question": 2,
+      "folder": "day-01/level-01/question-02/",
+      "title": "Move Zeroes",
+      "difficulty": "Easy",
+      "topic": "Arrays & Hashing",
       "commit_sha": ""
     }
   ],
-  "last_updated": "2026-12-14T05:33:16.960064+00:00"
+  "last_updated": "2026-12-14T05:44:24.920026+00:00"
 }
