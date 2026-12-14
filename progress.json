@@ -1,11 +1,26 @@
 {
-  "repo_name": "dsa_problem",
-  "goal_id": 2,
-  "status": "CONFIGURED",
-  "solved_count": 0,
+  "repository_name": "dsa_problem",
   "total_target": 112,
-  "current_day": 1,
-  "current_level": 1,
-  "current_question": 1,
-  "last_updated": "2026-12-14T05:32:52.238439+00:00"
+  "total_solved": 1,
+  "completion_percentage": 0.9,
+  "is_completed": false,
+  "current_pointer": {
+    "day": 1,
+    "level": 1,
+    "question": 2,
+    "folder_path": "day-01/level-01/question-02/"
+  },
+  "solved_solutions": [
+    {
+      "day": 1,
+      "level": 1,
+      "question": 1,
+      "folder": "day-01/level-01/question-01/",
+      "title": "Linear Search: First Occurrence of Target",
+      "difficulty": "Easy",
+      "topic": "Arrays & Hashing",
+      "commit_sha": ""
+    }
+  ],
+  "last_updated": "2026-12-14T05:33:16.960064+00:00"
 }
